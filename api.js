@@ -1,5 +1,5 @@
 const SUBJECTS = [
-  { code: 'ITS120P', title: 'Application Development', slots: 3 },
+  { code: 'ITS120P', title: 'Applications Development', slots: 3 },
   { code: 'ITS121P', title: 'Information Assurance', slots: 0 },
   { code: 'CS101', title: 'Computer Programming 1', slots: 12 },
 ];
