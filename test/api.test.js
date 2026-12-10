@@ -1,6 +1,3 @@
-// test/api.test.js
-// Two tests are written for you. You will add a third in Part C.
-
 const { test } = require('node:test');
 const assert = require('node:assert');
 const { findSubject, reserveSlot } = require('../api');
